@@ -1,0 +1,4 @@
+project_id = "bdjuwcbcmkmmsrmktpwi"
+
+[functions.calculate-website-cost]
+verify_jwt = true
